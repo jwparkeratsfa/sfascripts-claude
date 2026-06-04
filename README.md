@@ -6,11 +6,11 @@ Scripts and automation tools for use with Claude Code.
 
 Clone this repo and run scripts from the project root.
 
-## Requirments
+## Requirements
 
 - Python 3.10+
 - Node.js 18+
 
 ## Usage
 
-See individual script files for usage instrutions.
+See individual script files for usage instructions.
